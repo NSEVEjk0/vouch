@@ -1,0 +1,1359 @@
+{
+ "capturedAt": "2026-12-17T23:45:43.518Z",
+ "network": {
+  "name": "CKB Pudge testnet",
+  "currency": "Fibt",
+  "fnnVersion": "0.10.1",
+  "shannonsPerUnit": 100000000
+ },
+ "channel": {
+  "at": "2026-12-17T23:45:43.518Z",
+  "payee": {
+   "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+   "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+   "state": "ChannelReady",
+   "is_public": true,
+   "enabled": true,
+   "local_balance": 4250000000,
+   "remote_balance": 35750000000,
+   "offered_tlc_balance": 0,
+   "received_tlc_balance": 0,
+   "pending_tlcs": 0
+  },
+  "payer": {
+   "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+   "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+   "state": "ChannelReady",
+   "is_public": true,
+   "enabled": true,
+   "local_balance": 35750000000,
+   "remote_balance": 4250000000,
+   "offered_tlc_balance": 0,
+   "received_tlc_balance": 0,
+   "pending_tlcs": 0
+  }
+ },
+ "counts": {
+  "total": 4,
+  "settled": 2,
+  "cancelledGhost": 1,
+  "cancelledAsker": 1,
+  "awaiting": 0,
+  "held": 0,
+  "sealed": 0,
+  "slashed": 2
+ },
+ "requests": [
+  {
+   "id": "req_0c6c73ef2f0c",
+   "seq": 4,
+   "expertHandle": "claim-test",
+   "brief": "Key withheld test: seal, reveal, but never release K until the bond is claimed.",
+   "askerLabel": null,
+   "priceUnits": 1,
+   "bondUnits": 1,
+   "currency": "Fibt",
+   "paymentHash": "0x1b7b2c73d57f65820ae385296845ad5f375448806018a6e1b4e4dbd2fa015a29",
+   "invoiceAddress": "fibt1000000001pugw7y8jd4wgfw0pmm6vk9sl3pax5gqgumsn7vyv8fzre4kexx63dnf6l2j4ehxln080gaafquc0a7jhkhwnna8tk7yrmv7ddfsgsldud7aqlcptk9slmep2504rrj43774kf8edgsasu43pvq2695d90x60ez87775j95jxd9avveen2s2nxwmetau87d6ztqv8d8ajkq3855ajsfl8hslq5nh90esjwl5hpgnyg7xkedtauqvzrmd79kgl0wepetag73408gqmzq6agkl6kjmjt7zf8tf80yqgmcnv3332x8j4l7nzdnhvrw7wx4s5ufgkfumqkefttyr6js3ec5x83ra8qhfjevpnplau7x90ksqwztydyytzdky3unkqxvwjk7xwkqpytnzs7",
+   "payExpirySeconds": 900,
+   "replyWindowSeconds": 60,
+   "keyReleaseGraceSeconds": 20,
+   "status": "settled",
+   "createdAt": 1797550872582,
+   "invoiceStatus": "Paid",
+   "heldAt": 1797550872927,
+   "replyDeadlineAt": 1797550932927,
+   "sealedAt": 1797550873103,
+   "commitment": {
+    "alg": "ECDSA-P256-SHA256",
+    "payload": "vouch:reply-commitment:v1|req_0c6c73ef2f0c|0xe5ed26e11fc109df1f669291b15801d14b85d9c6846217d361cf0fbb7b9f3329|0xe40665e9b115a130ee2663b2afd727daf5ccac7740edbb87406d57018365dc5b|2026-12-17T23:41:13.103Z",
+    "signature": "OYkvhxl2/CJ2YWGyqNySKA8WGLB73MybpW8g2GGD/SADRRtOY0lC9BBnRmm/D1p55VPCZSHM7SwNLbTY4qhuvQ==",
+    "publicKeySpkiB64": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEXmdaejSRP8ZUnaEpME+Sm8cXACzEyN9EFXYDKsjulsQqUDpgyAUcO2eY/cz1V7v/BmwzIZtyyXhv5WaWNSRSYw==",
+    "ciphertextHash": "0xe5ed26e11fc109df1f669291b15801d14b85d9c6846217d361cf0fbb7b9f3329",
+    "hK": "0xe40665e9b115a130ee2663b2afd727daf5ccac7740edbb87406d57018365dc5b",
+    "committedAt": "2026-12-17T23:41:13.103Z"
+   },
+   "ciphertext": {
+    "ciphertextB64": "NL0KuY8027v4I6BooLA3UkWljliS7hSnWCb5LaStrrckBf+DeCXjXshzVXXMlmkmN7d9Dmjrq7xSqB7K2c48yYh4yghIGgGYxWYkPOIlQRbybAU=",
+    "ivB64": "WNQjNahfH1Ri3MJH",
+    "bytes": 83
+   },
+   "settledAt": 1797550873214,
+   "revealedPreimage": "0xbefd5c7465cd47bf3fa8e5aad6d2482656a8e53d19f960eff1b1e7d785bee90c",
+   "releasedK": null,
+   "keyReleasedAt": null,
+   "cancelledAt": null,
+   "cancelReason": null,
+   "bondSlashed": true,
+   "bondSlash": {
+    "reason": "key_withheld",
+    "amountUnits": 1,
+    "paymentHash": "0x408df699b9ba15ace815af4a91e13bfc40ba8cef8ade33465070f3e9e489fbd1",
+    "status": "Success",
+    "feeShannons": 0,
+    "fromPubkey": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53",
+    "toPubkey": "0371a8e875ccb1e37fe3f0d038e4bb2480aa199ad5ba03246fca4a0181b9634392",
+    "at": "2026-12-17T23:41:33.593Z",
+    "node": "payee (expert node keysend)"
+   },
+   "payment": {
+    "demoWallet": true,
+    "paymentHash": "0x1b7b2c73d57f65820ae385296845ad5f375448806018a6e1b4e4dbd2fa015a29",
+    "status": "Success",
+    "startedAt": "2026-12-17T23:41:12.670Z",
+    "label": "testnet demo wallet (operator-funded node)",
+    "preimage": "0xbefd5c7465cd47bf3fa8e5aad6d2482656a8e53d19f960eff1b1e7d785bee90c",
+    "feeShannons": 0
+   },
+   "evidence": {
+    "rpc": [
+     {
+      "at": "2026-12-17T23:41:12.582Z",
+      "node": "payee",
+      "method": "new_invoice(hold)",
+      "params": {
+       "amount": "0x5f5e100",
+       "currency": "Fibt",
+       "description": "Vouch reply \u00b7 claim-test \u00b7 req_0c6c73ef2f0c",
+       "expiry": "0x384",
+       "payment_hash": "0x1b7b2c73d57f65820ae385296845ad5f375448806018a6e1b4e4dbd2fa015a29",
+       "hash_algorithm": "sha256"
+      },
+      "result": {
+       "payment_hash": "0x1b7b2c73d57f65820ae385296845ad5f375448806018a6e1b4e4dbd2fa015a29",
+       "invoice_address_prefix": "fibt1000000001pugw7y8jd4wgfw0pmm6vk9\u2026",
+       "attrs": [
+        {
+         "description": "Vouch reply \u00b7 claim-test \u00b7 req_0c6c73ef2f0c"
+        },
+        {
+         "expiry_time": "0x384"
+        },
+        {
+         "final_htlc_minimum_expiry_delta": "0x927c00"
+        },
+        {
+         "hash_algorithm": "sha256"
+        },
+        {
+         "payee_public_key": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+        }
+       ]
+      }
+     },
+     {
+      "at": "2026-12-17T23:41:12.670Z",
+      "node": "payer",
+      "method": "send_payment(invoice)",
+      "params": {
+       "invoice_prefix": "fibt1000000001pugw7y8jd4wgfw0pmm6vk9\u2026"
+      },
+      "result": {
+       "payment_hash": "0x1b7b2c73d57f65820ae385296845ad5f375448806018a6e1b4e4dbd2fa015a29",
+       "status": "Created"
+      }
+     },
+     {
+      "at": "2026-12-17T23:41:12.927Z",
+      "node": "payee",
+      "method": "get_invoice(polled)",
+      "params": {
+       "payment_hash": "0x1b7b2c73d57f65820ae385296845ad5f375448806018a6e1b4e4dbd2fa015a29"
+      },
+      "result": {
+       "status": "Received"
+      }
+     },
+     {
+      "at": "2026-12-17T23:41:13.103Z",
+      "node": "gateway",
+      "method": "sign_commitment",
+      "params": {
+       "requestId": "req_0c6c73ef2f0c",
+       "ciphertextHash": "0xe5ed26e11fc109df1f669291b15801d14b85d9c6846217d361cf0fbb7b9f3329",
+       "hK": "0xe40665e9b115a130ee2663b2afd727daf5ccac7740edbb87406d57018365dc5b",
+       "committedAt": "2026-12-17T23:41:13.103Z"
+      },
+      "result": {
+       "signature_prefix": "OYkvhxl2/CJ2YWGyqNySKA8W\u2026",
+       "alg": "ECDSA-P256-SHA256"
+      }
+     },
+     {
+      "at": "2026-12-17T23:41:13.214Z",
+      "node": "payee",
+      "method": "settle_invoice",
+      "params": {
+       "payment_hash": "0x1b7b2c73d57f65820ae385296845ad5f375448806018a6e1b4e4dbd2fa015a29",
+       "payment_preimage": "0xbefd5c7465cd47bf3fa8e5aad6d2482656a8e53d19f960eff1b1e7d785bee90c"
+      },
+      "result": {
+       "ok": true,
+       "result": {}
+      }
+     },
+     {
+      "at": "2026-12-17T23:41:13.223Z",
+      "node": "payee",
+      "method": "get_invoice(settled)",
+      "params": {
+       "payment_hash": "0x1b7b2c73d57f65820ae385296845ad5f375448806018a6e1b4e4dbd2fa015a29"
+      },
+      "result": {
+       "status": "Received"
+      }
+     },
+     {
+      "at": "2026-12-17T23:41:13.223Z",
+      "node": "payer",
+      "method": "get_payment(settled)",
+      "params": {
+       "payment_hash": "0x1b7b2c73d57f65820ae385296845ad5f375448806018a6e1b4e4dbd2fa015a29"
+      },
+      "result": {
+       "status": "Success",
+       "preimage": "0xbefd5c7465cd47bf3fa8e5aad6d2482656a8e53d19f960eff1b1e7d785bee90c"
+      }
+     },
+     {
+      "at": "2026-12-17T23:41:13.265Z",
+      "node": "payee",
+      "method": "get_invoice(settled)",
+      "params": {
+       "payment_hash": "0x1b7b2c73d57f65820ae385296845ad5f375448806018a6e1b4e4dbd2fa015a29"
+      },
+      "result": {
+       "status": "Received"
+      }
+     },
+     {
+      "at": "2026-12-17T23:41:13.265Z",
+      "node": "payer",
+      "method": "get_payment(settled)",
+      "params": {
+       "payment_hash": "0x1b7b2c73d57f65820ae385296845ad5f375448806018a6e1b4e4dbd2fa015a29"
+      },
+      "result": {
+       "status": "Success",
+       "preimage": "0xbefd5c7465cd47bf3fa8e5aad6d2482656a8e53d19f960eff1b1e7d785bee90c"
+      }
+     },
+     {
+      "at": "2026-12-17T23:41:13.470Z",
+      "node": "payee",
+      "method": "get_invoice(settled)",
+      "params": {
+       "payment_hash": "0x1b7b2c73d57f65820ae385296845ad5f375448806018a6e1b4e4dbd2fa015a29"
+      },
+      "result": {
+       "status": "Paid"
+      }
+     },
+     {
+      "at": "2026-12-17T23:41:13.470Z",
+      "node": "payer",
+      "method": "get_payment(settled)",
+      "params": {
+       "payment_hash": "0x1b7b2c73d57f65820ae385296845ad5f375448806018a6e1b4e4dbd2fa015a29"
+      },
+      "result": {
+       "status": "Success",
+       "preimage": "0xbefd5c7465cd47bf3fa8e5aad6d2482656a8e53d19f960eff1b1e7d785bee90c"
+      }
+     },
+     {
+      "at": "2026-12-17T23:41:33.337Z",
+      "node": "payee",
+      "method": "send_payment(keysend bond)",
+      "params": {
+       "target_pubkey": "0371a8e875ccb1e37fe3f0d038e4bb2480aa199ad5ba03246fca4a0181b9634392",
+       "amount": "0x5f5e100",
+       "keysend": true,
+       "reason": "key_withheld"
+      },
+      "result": {
+       "payment_hash": "0x408df699b9ba15ace815af4a91e13bfc40ba8cef8ade33465070f3e9e489fbd1",
+       "status": "Created"
+      }
+     },
+     {
+      "at": "2026-12-17T23:41:33.593Z",
+      "node": "payee",
+      "method": "get_payment(bond)",
+      "params": {
+       "payment_hash": "0x408df699b9ba15ace815af4a91e13bfc40ba8cef8ade33465070f3e9e489fbd1"
+      },
+      "result": {
+       "status": "Success",
+       "fee": "0x0",
+       "failed_error": null
+      }
+     }
+    ],
+    "balances": [
+     {
+      "label": "created (invoice Open)",
+      "at": "2026-12-17T23:41:12.586Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 4250000000,
+       "remote_balance": 35750000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 35750000000,
+       "remote_balance": 4250000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      }
+     },
+     {
+      "label": "held (Received \u2014 funds encumbered in TLC)",
+      "at": "2026-12-17T23:41:12.930Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 4250000000,
+       "remote_balance": 35750000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 100000000,
+       "pending_tlcs": 1
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 35750000000,
+       "remote_balance": 4250000000,
+       "offered_tlc_balance": 100000000,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      }
+     },
+     {
+      "label": "settled (Paid \u2014 funds moved to expert)",
+      "at": "2026-12-17T23:41:13.473Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 4350000000,
+       "remote_balance": 35650000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 35650000000,
+       "remote_balance": 4350000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      }
+     },
+     {
+      "label": "bond slashed (key_withheld)",
+      "at": "2026-12-17T23:41:33.595Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 4250000000,
+       "remote_balance": 35750000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 35750000000,
+       "remote_balance": 4250000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      }
+     }
+    ]
+   },
+   "errors": [],
+   "invoiceFinalStatus": "Paid",
+   "paymentFinalChecked": true,
+   "bondSlashAttempts": 1,
+   "expert": {
+    "handle": "claim-test",
+    "name": "Claim Test",
+    "role": "Automated test expert",
+    "bio": "Tests the key-withheld bond claim path.",
+    "priceUnits": 1,
+    "replyWindowSeconds": 60,
+    "bondUnits": 1,
+    "keyReleaseGraceSeconds": 20,
+    "color": "#1f3f6b",
+    "initials": "CT",
+    "createdAt": "2026-12-17T23:41:12.478Z",
+    "stats": {
+     "requestsHeld": 1,
+     "repliesSealed": 1,
+     "completed": 1,
+     "ghosted": 0,
+     "onTimeReplies": 1,
+     "onTimeRate": 1,
+     "medianReplyMs": 176,
+     "bondPerRequestUnits": null,
+     "slashedUnits": 1,
+     "keyWithheldClaims": 1
+    }
+   },
+   "keyClaimEligibleAt": 1797550893214,
+   "replyRemainingMs": null,
+   "computed": {
+    "canPayDemo": false,
+    "canSeal": false,
+    "canReveal": false,
+    "canReleaseKey": true,
+    "canClaimBond": true,
+    "canCancel": false,
+    "isGhosted": false
+   }
+  },
+  {
+   "id": "req_130bc9e76df5",
+   "seq": 3,
+   "expertHandle": "nadia",
+   "brief": "Invariant test: reveal must fail before a commitment exists.",
+   "askerLabel": null,
+   "priceUnits": 2,
+   "bondUnits": 3,
+   "currency": "Fibt",
+   "paymentHash": "0xdc304777b7b415fca94ba8fd9e2ca3fcc980e2ad2d192f56fce834bd8b6169c8",
+   "invoiceAddress": "fibt2000000001pm53d6g6gkzgfw0pnm6vks8rdtrurfwwumsexvp60kdeykncdfxmydez5j3mzmgnnaen8hzmlv97nlcxuz8augtl9k2vt0wucpdnx75sfq69aps2uhvncayvwaugxf23485ue2xm6yamrfnrtzvs3g96amzcljjsrk8vt9sec6nnemymhuka9ahf8l9h428gr2jjmgtk9tltv8fj5pc7kxd38n78k8v36q3zt87s4nkx63w7dfn3j7gtj9ln6l0e65kzpy8v53rkxalc0f3fmgvhwljvqgymnhgxa6rk60huskjuufwu8pdlf635tqf0tpklu29fqlwl5qxms5a2xh9xp56zeqkddwftjgkcnuyq2j2eeak6je55g26dtdxdfdcqquyl5ds",
+   "payExpirySeconds": 900,
+   "replyWindowSeconds": 90,
+   "keyReleaseGraceSeconds": 20,
+   "status": "cancelled",
+   "createdAt": 1797550872153,
+   "invoiceStatus": "Cancelled",
+   "heldAt": 1797550872432,
+   "replyDeadlineAt": 1797550962432,
+   "sealedAt": null,
+   "commitment": null,
+   "ciphertext": null,
+   "settledAt": null,
+   "revealedPreimage": null,
+   "releasedK": null,
+   "keyReleasedAt": null,
+   "cancelledAt": 1797550872470,
+   "cancelReason": "asker_cancelled",
+   "bondSlashed": false,
+   "bondSlash": null,
+   "payment": {
+    "demoWallet": true,
+    "paymentHash": "0xdc304777b7b415fca94ba8fd9e2ca3fcc980e2ad2d192f56fce834bd8b6169c8",
+    "status": "Created",
+    "startedAt": "2026-12-17T23:41:12.177Z",
+    "label": "testnet demo wallet (operator-funded node)"
+   },
+   "evidence": {
+    "rpc": [
+     {
+      "at": "2026-12-17T23:41:12.153Z",
+      "node": "payee",
+      "method": "new_invoice(hold)",
+      "params": {
+       "amount": "0xbebc200",
+       "currency": "Fibt",
+       "description": "Vouch reply \u00b7 nadia \u00b7 req_130bc9e76df5",
+       "expiry": "0x384",
+       "payment_hash": "0xdc304777b7b415fca94ba8fd9e2ca3fcc980e2ad2d192f56fce834bd8b6169c8",
+       "hash_algorithm": "sha256"
+      },
+      "result": {
+       "payment_hash": "0xdc304777b7b415fca94ba8fd9e2ca3fcc980e2ad2d192f56fce834bd8b6169c8",
+       "invoice_address_prefix": "fibt2000000001pm53d6g6gkzgfw0pnm6vks\u2026",
+       "attrs": [
+        {
+         "description": "Vouch reply \u00b7 nadia \u00b7 req_130bc9e76df5"
+        },
+        {
+         "expiry_time": "0x384"
+        },
+        {
+         "final_htlc_minimum_expiry_delta": "0x927c00"
+        },
+        {
+         "hash_algorithm": "sha256"
+        },
+        {
+         "payee_public_key": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+        }
+       ]
+      }
+     },
+     {
+      "at": "2026-12-17T23:41:12.177Z",
+      "node": "payer",
+      "method": "send_payment(invoice)",
+      "params": {
+       "invoice_prefix": "fibt2000000001pm53d6g6gkzgfw0pnm6vks\u2026"
+      },
+      "result": {
+       "payment_hash": "0xdc304777b7b415fca94ba8fd9e2ca3fcc980e2ad2d192f56fce834bd8b6169c8",
+       "status": "Created"
+      }
+     },
+     {
+      "at": "2026-12-17T23:41:12.432Z",
+      "node": "payee",
+      "method": "get_invoice(polled)",
+      "params": {
+       "payment_hash": "0xdc304777b7b415fca94ba8fd9e2ca3fcc980e2ad2d192f56fce834bd8b6169c8"
+      },
+      "result": {
+       "status": "Received"
+      }
+     },
+     {
+      "at": "2026-12-17T23:41:12.470Z",
+      "node": "payee",
+      "method": "cancel_invoice(asker)",
+      "params": {
+       "payment_hash": "0xdc304777b7b415fca94ba8fd9e2ca3fcc980e2ad2d192f56fce834bd8b6169c8"
+      },
+      "result": {
+       "ok": true,
+       "status": "Cancelled"
+      }
+     }
+    ],
+    "balances": [
+     {
+      "label": "created (invoice Open)",
+      "at": "2026-12-17T23:41:12.158Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 4250000000,
+       "remote_balance": 35750000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 35750000000,
+       "remote_balance": 4250000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      }
+     },
+     {
+      "label": "held (Received \u2014 funds encumbered in TLC)",
+      "at": "2026-12-17T23:41:12.436Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 4250000000,
+       "remote_balance": 35750000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 200000000,
+       "pending_tlcs": 1
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 35750000000,
+       "remote_balance": 4250000000,
+       "offered_tlc_balance": 200000000,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      }
+     },
+     {
+      "label": "cancelled by asker",
+      "at": "2026-12-17T23:41:12.472Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 4250000000,
+       "remote_balance": 35750000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 200000000,
+       "pending_tlcs": 1
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 35750000000,
+       "remote_balance": 4250000000,
+       "offered_tlc_balance": 200000000,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      }
+     }
+    ]
+   },
+   "errors": [],
+   "expert": {
+    "handle": "nadia",
+    "name": "Nadia Okafor",
+    "role": "Fractional Product Operator \u00b7 ex-Stripe",
+    "bio": "I help seed-stage teams price, scope and ship payments products. I get more inbound than I can answer, so every Vouch reply is short, direct and guaranteed \u2014 or you get your money back plus my bond. Demo profile \u00b7 90-second reply window so you can watch a hold expire live.",
+    "priceUnits": 2,
+    "replyWindowSeconds": 90,
+    "bondUnits": 3,
+    "keyReleaseGraceSeconds": 20,
+    "color": "#1f5b4f",
+    "initials": "NO",
+    "createdAt": "2026-12-17T23:40:53.664Z",
+    "stats": {
+     "requestsHeld": 2,
+     "repliesSealed": 1,
+     "completed": 1,
+     "ghosted": 0,
+     "onTimeReplies": 1,
+     "onTimeRate": 1,
+     "medianReplyMs": 830,
+     "bondPerRequestUnits": null,
+     "slashedUnits": 0,
+     "keyWithheldClaims": 0
+    }
+   },
+   "keyClaimEligibleAt": null,
+   "replyRemainingMs": null,
+   "computed": {
+    "canPayDemo": false,
+    "canSeal": false,
+    "canReveal": false,
+    "canReleaseKey": false,
+    "canClaimBond": false,
+    "canCancel": false,
+    "isGhosted": false
+   }
+  },
+  {
+   "id": "req_e4394c9efa7b",
+   "seq": 2,
+   "expertHandle": "ghost-test",
+   "brief": "Ghost test: pay the hold and let the reply window expire without sealing.",
+   "askerLabel": null,
+   "priceUnits": 1,
+   "bondUnits": 1,
+   "currency": "Fibt",
+   "paymentHash": "0xb1c597e0ddec14cc0c0baf3ecd784e6b0ba5b2a53a526d9971f2a43c69105e42",
+   "invoiceAddress": "fibt1000000001pugw7y8jd4wgfw0pmm6vkflsw3vevr2ujh5wd09snvdhzzuq5a8wr0spkjg9k46mrg0w24f3s5tpmt5k3a3wzls5e38xtc0efja730zedssq5g4cxtag9ja0mxdsgcl573hag86xrv89m85kqkl7zhx9zxqur9wzf0ylckxg2h2uxjn5vuj8yeaw5h7chk0hgmaedmy3tz4d4jt0hsg6fdwscza59wcs28qf87p02pn732kcayau888cxewnsgzugmxvpffe0fd37j6ktqpdrg2sjxfupppevzs9hd6zuxy4p2hyaaaam4hja4ehv4z79q2zcagnj8nn9v4lcekqg7nndc20uumqr0p5pwdldpyll0j2luyvfccn2taw8p9pgv64vat7kqqnv2vvj",
+   "payExpirySeconds": 900,
+   "replyWindowSeconds": 10,
+   "keyReleaseGraceSeconds": 20,
+   "status": "cancelled",
+   "createdAt": 1797550860327,
+   "invoiceStatus": "Received",
+   "heldAt": 1797550860679,
+   "replyDeadlineAt": 1797550870679,
+   "sealedAt": null,
+   "commitment": null,
+   "ciphertext": null,
+   "settledAt": null,
+   "revealedPreimage": null,
+   "releasedK": null,
+   "keyReleasedAt": null,
+   "cancelledAt": 1797550870712,
+   "cancelReason": "ghost_deadline",
+   "bondSlashed": true,
+   "bondSlash": {
+    "reason": "ghost_deadline",
+    "amountUnits": 1,
+    "paymentHash": "0x7175d5372379400f369b1c08d8e5fa02e488365aafa90ffd1bf0c89fa36f145f",
+    "status": "Success",
+    "feeShannons": 0,
+    "fromPubkey": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53",
+    "toPubkey": "0371a8e875ccb1e37fe3f0d038e4bb2480aa199ad5ba03246fca4a0181b9634392",
+    "at": "2026-12-17T23:41:11.243Z",
+    "node": "payee (expert node keysend)"
+   },
+   "payment": {
+    "demoWallet": true,
+    "paymentHash": "0xb1c597e0ddec14cc0c0baf3ecd784e6b0ba5b2a53a526d9971f2a43c69105e42",
+    "status": "Failed",
+    "startedAt": "2026-12-17T23:41:00.425Z",
+    "label": "testnet demo wallet (operator-funded node)",
+    "failedError": "InvoiceCancelled"
+   },
+   "evidence": {
+    "rpc": [
+     {
+      "at": "2026-12-17T23:41:00.327Z",
+      "node": "payee",
+      "method": "new_invoice(hold)",
+      "params": {
+       "amount": "0x5f5e100",
+       "currency": "Fibt",
+       "description": "Vouch reply \u00b7 ghost-test \u00b7 req_e4394c9efa7b",
+       "expiry": "0x384",
+       "payment_hash": "0xb1c597e0ddec14cc0c0baf3ecd784e6b0ba5b2a53a526d9971f2a43c69105e42",
+       "hash_algorithm": "sha256"
+      },
+      "result": {
+       "payment_hash": "0xb1c597e0ddec14cc0c0baf3ecd784e6b0ba5b2a53a526d9971f2a43c69105e42",
+       "invoice_address_prefix": "fibt1000000001pugw7y8jd4wgfw0pmm6vkf\u2026",
+       "attrs": [
+        {
+         "description": "Vouch reply \u00b7 ghost-test \u00b7 req_e4394c9efa7b"
+        },
+        {
+         "expiry_time": "0x384"
+        },
+        {
+         "final_htlc_minimum_expiry_delta": "0x927c00"
+        },
+        {
+         "hash_algorithm": "sha256"
+        },
+        {
+         "payee_public_key": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+        }
+       ]
+      }
+     },
+     {
+      "at": "2026-12-17T23:41:00.425Z",
+      "node": "payer",
+      "method": "send_payment(invoice)",
+      "params": {
+       "invoice_prefix": "fibt1000000001pugw7y8jd4wgfw0pmm6vkf\u2026"
+      },
+      "result": {
+       "payment_hash": "0xb1c597e0ddec14cc0c0baf3ecd784e6b0ba5b2a53a526d9971f2a43c69105e42",
+       "status": "Created"
+      }
+     },
+     {
+      "at": "2026-12-17T23:41:00.679Z",
+      "node": "payee",
+      "method": "get_invoice(polled)",
+      "params": {
+       "payment_hash": "0xb1c597e0ddec14cc0c0baf3ecd784e6b0ba5b2a53a526d9971f2a43c69105e42"
+      },
+      "result": {
+       "status": "Received"
+      }
+     },
+     {
+      "at": "2026-12-17T23:41:10.711Z",
+      "node": "payee",
+      "method": "cancel_invoice",
+      "params": {
+       "payment_hash": "0xb1c597e0ddec14cc0c0baf3ecd784e6b0ba5b2a53a526d9971f2a43c69105e42"
+      },
+      "result": {
+       "ok": true,
+       "result": {
+        "invoice_address": "fibt1000000001pugw7y8jd4wgfw0pmm6vkflsw3vevr2ujh5wd09snvdhzzuq5a8wr0spkjg9k46mrg0w24f3s5tpmt5k3a3wzls5e38xtc0efja730zedssq5g4cxtag9ja0mxdsgcl573hag86xrv89m85kqkl7zhx9zxqur9wzf0ylckxg2h2uxjn5vuj8yeaw5h7chk0hgmaedmy3tz4d4jt0hsg6fdwscza59wcs28qf87p02pn732kcayau888cxewnsgzugmxvpffe0fd37j6ktqpdrg2sjxfupppevzs9hd6zuxy4p2hyaaaam4hja4ehv4z79q2zcagnj8nn9v4lcekqg7nndc20uumqr0p5pwdldpyll0j2luyvfccn2taw8p9pgv64vat7kqqnv2vvj",
+        "invoice": {
+         "currency": "Fibt",
+         "amount": "0x5f5e100",
+         "signature": "05170d1a021c060415010a17041d1d1d1d1b1517121d1519170c15021e05000a02181d081312071313050c151f18191600081e13130d180a0f1c1c1b00030f0114010e0d1f0d01041f1f0f120a1f1c040c091818130a0b1d0e07010501080c1a150c1d0b1e160000",
+         "data": {
+          "timestamp": "0x1a286616826",
+          "payment_hash": "0xb1c597e0ddec14cc0c0baf3ecd784e6b0ba5b2a53a526d9971f2a43c69105e42",
+          "attrs": [
+           {
+            "description": "Vouch reply \u00b7 ghost-test \u00b7 req_e4394c9efa7b"
+           },
+           {
+            "expiry_time": "0x384"
+           },
+           {
+            "final_htlc_minimum_expiry_delta": "0x927c00"
+           },
+           {
+            "hash_algorithm": "sha256"
+           },
+           {
+            "payee_public_key": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+           }
+          ]
+         }
+        },
+        "status": "Cancelled"
+       }
+      }
+     },
+     {
+      "at": "2026-12-17T23:41:10.712Z",
+      "node": "payee",
+      "method": "get_invoice(after cancel)",
+      "params": {
+       "payment_hash": "0xb1c597e0ddec14cc0c0baf3ecd784e6b0ba5b2a53a526d9971f2a43c69105e42"
+      },
+      "result": {
+       "status": "Cancelled"
+      }
+     },
+     {
+      "at": "2026-12-17T23:41:10.969Z",
+      "node": "payer",
+      "method": "get_payment(after cancel)",
+      "params": {
+       "payment_hash": "0xb1c597e0ddec14cc0c0baf3ecd784e6b0ba5b2a53a526d9971f2a43c69105e42"
+      },
+      "result": {
+       "status": "Failed",
+       "failed_error": "InvoiceCancelled"
+      }
+     },
+     {
+      "at": "2026-12-17T23:41:10.987Z",
+      "node": "payee",
+      "method": "send_payment(keysend bond)",
+      "params": {
+       "target_pubkey": "0371a8e875ccb1e37fe3f0d038e4bb2480aa199ad5ba03246fca4a0181b9634392",
+       "amount": "0x5f5e100",
+       "keysend": true,
+       "reason": "ghost_deadline"
+      },
+      "result": {
+       "payment_hash": "0x7175d5372379400f369b1c08d8e5fa02e488365aafa90ffd1bf0c89fa36f145f",
+       "status": "Created"
+      }
+     },
+     {
+      "at": "2026-12-17T23:41:11.243Z",
+      "node": "payee",
+      "method": "get_payment(bond)",
+      "params": {
+       "payment_hash": "0x7175d5372379400f369b1c08d8e5fa02e488365aafa90ffd1bf0c89fa36f145f"
+      },
+      "result": {
+       "status": "Success",
+       "fee": "0x0",
+       "failed_error": null
+      }
+     }
+    ],
+    "balances": [
+     {
+      "label": "created (invoice Open)",
+      "at": "2026-12-17T23:41:00.330Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 4350000000,
+       "remote_balance": 35650000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 35650000000,
+       "remote_balance": 4350000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      }
+     },
+     {
+      "label": "held (Received \u2014 funds encumbered in TLC)",
+      "at": "2026-12-17T23:41:00.682Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 4350000000,
+       "remote_balance": 35650000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 100000000,
+       "pending_tlcs": 1
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 35650000000,
+       "remote_balance": 4350000000,
+       "offered_tlc_balance": 100000000,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      }
+     },
+     {
+      "label": "cancelled by expiry (ghost)",
+      "at": "2026-12-17T23:41:10.973Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 4350000000,
+       "remote_balance": 35650000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 35650000000,
+       "remote_balance": 4350000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      }
+     },
+     {
+      "label": "bond slashed (ghost_deadline)",
+      "at": "2026-12-17T23:41:11.246Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 4250000000,
+       "remote_balance": 35750000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 35750000000,
+       "remote_balance": 4250000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      }
+     }
+    ]
+   },
+   "errors": [],
+   "invoiceFinalStatus": "Cancelled",
+   "bondSlashAttempts": 1,
+   "expert": {
+    "handle": "ghost-test",
+    "name": "Ghost Test",
+    "role": "Automated test expert",
+    "bio": "Short-window expert for expiry verification.",
+    "priceUnits": 1,
+    "replyWindowSeconds": 10,
+    "bondUnits": 1,
+    "keyReleaseGraceSeconds": 20,
+    "color": "#5b3a1f",
+    "initials": "GT",
+    "createdAt": "2026-12-17T23:41:00.243Z",
+    "stats": {
+     "requestsHeld": 1,
+     "repliesSealed": 0,
+     "completed": 0,
+     "ghosted": 1,
+     "onTimeReplies": 0,
+     "onTimeRate": null,
+     "medianReplyMs": null,
+     "bondPerRequestUnits": null,
+     "slashedUnits": 1,
+     "keyWithheldClaims": 0
+    }
+   },
+   "keyClaimEligibleAt": null,
+   "replyRemainingMs": null,
+   "computed": {
+    "canPayDemo": false,
+    "canSeal": false,
+    "canReveal": false,
+    "canReleaseKey": false,
+    "canClaimBond": false,
+    "canCancel": false,
+    "isGhosted": true
+   }
+  },
+  {
+   "id": "req_261324edf3c7",
+   "seq": 1,
+   "expertHandle": "nadia",
+   "brief": "We are launching a paid API on Fiber. What pricing and metering mistakes should we avoid in month one?",
+   "askerLabel": "e2e-asker",
+   "priceUnits": 2,
+   "bondUnits": 3,
+   "currency": "Fibt",
+   "paymentHash": "0xff7940cbf36b830aa6ad8657cdfd0bfad9627b14190af43ab1621cef356db06e",
+   "invoiceAddress": "fibt2000000001pm53d6g6gkzgfw0pnm6vkucz0erwsvcmwkqqk0zza640ggwg0myum8ap9956unzsfd6vvp6n4qlrqxvrk34mt3f8fs2rhp8t5zaz3lhuq3le009lner7lxjtyeqzfpmnppzku6ae3y5q03ckr3vwx3mydv7pzajnm6wfvt5fzqyyck8n0rjgcu8wsrj3dv6glvqu4nmc7vllq9j3xv293uya09s4dty9tzp8ad9t0d37htxfsh3kwtfm2wrhnk27g8rdx5uwl6wwq9dcdt7djpus7dvsqzqpdmmr3z3nx3stus7cfkwjy73ydlewaynazuke3803sklgvechjhf93vt2r08xuaw7nuxmdc9yp7wm3z76tledpauzmd20xf3k5mpsqxz0j2a",
+   "payExpirySeconds": 900,
+   "replyWindowSeconds": 90,
+   "keyReleaseGraceSeconds": 20,
+   "status": "settled",
+   "createdAt": 1797550857407,
+   "invoiceStatus": "Paid",
+   "heldAt": 1797550857973,
+   "replyDeadlineAt": 1797550947973,
+   "sealedAt": 1797550858803,
+   "commitment": {
+    "alg": "ECDSA-P256-SHA256",
+    "payload": "vouch:reply-commitment:v1|req_261324edf3c7|0xd48b69ce57375686a8f8b9d7960bf372852c2c07e74abe0607138c0baa0723b8|0x641ac3c889584c858eed17dc8bf06eb03d48ef1094f2f265524b9e7d3fbd8074|2026-12-17T23:40:58.802Z",
+    "signature": "8J6KWiBvK/P0PxYsf66F1cTUwGMIxJ8YwJJICYg2sgdd9pr66ubzmQPGXIxHaUlAv5lyUD8TgkC5x8mHAzb9SQ==",
+    "publicKeySpkiB64": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEXmdaejSRP8ZUnaEpME+Sm8cXACzEyN9EFXYDKsjulsQqUDpgyAUcO2eY/cz1V7v/BmwzIZtyyXhv5WaWNSRSYw==",
+    "ciphertextHash": "0xd48b69ce57375686a8f8b9d7960bf372852c2c07e74abe0607138c0baa0723b8",
+    "hK": "0x641ac3c889584c858eed17dc8bf06eb03d48ef1094f2f265524b9e7d3fbd8074",
+    "committedAt": "2026-12-17T23:40:58.802Z"
+   },
+   "ciphertext": {
+    "ciphertextB64": "jZD2jiGzpuh2DgqJAc6rU7cFjbKcLIeIUDfRybYYuKJ/sAmzKIRZJa2lwpj+azV2zjxaO+gsinAw13jRrHZWbI0jkJUYFeNjTQykaSBgEypVfP7lEPVUsbVlwL40rXn+qcB4WddlymU8CQW0t4li/jVVKVRoaP7eujiC4C00PRoFviBhXXmcm7dM3JBYnLfTB0u4K3W1DciquRoPz22Q+sNbA/5Gu5yAzk8=",
+    "ivB64": "/3WUWPqy9tl4MkND",
+    "bytes": 170
+   },
+   "settledAt": 1797550859591,
+   "revealedPreimage": "0x847f1d42590215424c8d0258cd5f58ee1cc1efee1032f1b1035b3151c5f4f4da",
+   "releasedK": "0xb9d9781064338a6baa0bb8d08e40e93384cc8e268d960e0d3aa69bac0ba53e9f",
+   "keyReleasedAt": 1797550859958,
+   "cancelledAt": null,
+   "cancelReason": null,
+   "bondSlashed": false,
+   "bondSlash": null,
+   "payment": {
+    "demoWallet": true,
+    "paymentHash": "0xff7940cbf36b830aa6ad8657cdfd0bfad9627b14190af43ab1621cef356db06e",
+    "status": "Success",
+    "startedAt": "2026-12-17T23:40:57.719Z",
+    "label": "testnet demo wallet (operator-funded node)",
+    "preimage": "0x847f1d42590215424c8d0258cd5f58ee1cc1efee1032f1b1035b3151c5f4f4da",
+    "feeShannons": 0
+   },
+   "evidence": {
+    "rpc": [
+     {
+      "at": "2026-12-17T23:40:57.407Z",
+      "node": "payee",
+      "method": "new_invoice(hold)",
+      "params": {
+       "amount": "0xbebc200",
+       "currency": "Fibt",
+       "description": "Vouch reply \u00b7 nadia \u00b7 req_261324edf3c7",
+       "expiry": "0x384",
+       "payment_hash": "0xff7940cbf36b830aa6ad8657cdfd0bfad9627b14190af43ab1621cef356db06e",
+       "hash_algorithm": "sha256"
+      },
+      "result": {
+       "payment_hash": "0xff7940cbf36b830aa6ad8657cdfd0bfad9627b14190af43ab1621cef356db06e",
+       "invoice_address_prefix": "fibt2000000001pm53d6g6gkzgfw0pnm6vku\u2026",
+       "attrs": [
+        {
+         "description": "Vouch reply \u00b7 nadia \u00b7 req_261324edf3c7"
+        },
+        {
+         "expiry_time": "0x384"
+        },
+        {
+         "final_htlc_minimum_expiry_delta": "0x927c00"
+        },
+        {
+         "hash_algorithm": "sha256"
+        },
+        {
+         "payee_public_key": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+        }
+       ]
+      }
+     },
+     {
+      "at": "2026-12-17T23:40:57.719Z",
+      "node": "payer",
+      "method": "send_payment(invoice)",
+      "params": {
+       "invoice_prefix": "fibt2000000001pm53d6g6gkzgfw0pnm6vku\u2026"
+      },
+      "result": {
+       "payment_hash": "0xff7940cbf36b830aa6ad8657cdfd0bfad9627b14190af43ab1621cef356db06e",
+       "status": "Created"
+      }
+     },
+     {
+      "at": "2026-12-17T23:40:57.973Z",
+      "node": "payee",
+      "method": "get_invoice(polled)",
+      "params": {
+       "payment_hash": "0xff7940cbf36b830aa6ad8657cdfd0bfad9627b14190af43ab1621cef356db06e"
+      },
+      "result": {
+       "status": "Received"
+      }
+     },
+     {
+      "at": "2026-12-17T23:40:58.803Z",
+      "node": "gateway",
+      "method": "sign_commitment",
+      "params": {
+       "requestId": "req_261324edf3c7",
+       "ciphertextHash": "0xd48b69ce57375686a8f8b9d7960bf372852c2c07e74abe0607138c0baa0723b8",
+       "hK": "0x641ac3c889584c858eed17dc8bf06eb03d48ef1094f2f265524b9e7d3fbd8074",
+       "committedAt": "2026-12-17T23:40:58.802Z"
+      },
+      "result": {
+       "signature_prefix": "8J6KWiBvK/P0PxYsf66F1cTU\u2026",
+       "alg": "ECDSA-P256-SHA256"
+      }
+     },
+     {
+      "at": "2026-12-17T23:40:59.591Z",
+      "node": "payee",
+      "method": "settle_invoice",
+      "params": {
+       "payment_hash": "0xff7940cbf36b830aa6ad8657cdfd0bfad9627b14190af43ab1621cef356db06e",
+       "payment_preimage": "0x847f1d42590215424c8d0258cd5f58ee1cc1efee1032f1b1035b3151c5f4f4da"
+      },
+      "result": {
+       "ok": true,
+       "result": {}
+      }
+     },
+     {
+      "at": "2026-12-17T23:40:59.598Z",
+      "node": "payee",
+      "method": "get_invoice(settled)",
+      "params": {
+       "payment_hash": "0xff7940cbf36b830aa6ad8657cdfd0bfad9627b14190af43ab1621cef356db06e"
+      },
+      "result": {
+       "status": "Received"
+      }
+     },
+     {
+      "at": "2026-12-17T23:40:59.598Z",
+      "node": "payer",
+      "method": "get_payment(settled)",
+      "params": {
+       "payment_hash": "0xff7940cbf36b830aa6ad8657cdfd0bfad9627b14190af43ab1621cef356db06e"
+      },
+      "result": {
+       "status": "Inflight",
+       "preimage": null
+      }
+     },
+     {
+      "at": "2026-12-17T23:40:59.711Z",
+      "node": "payee",
+      "method": "get_invoice(settled)",
+      "params": {
+       "payment_hash": "0xff7940cbf36b830aa6ad8657cdfd0bfad9627b14190af43ab1621cef356db06e"
+      },
+      "result": {
+       "status": "Paid"
+      }
+     },
+     {
+      "at": "2026-12-17T23:40:59.711Z",
+      "node": "payer",
+      "method": "get_payment(settled)",
+      "params": {
+       "payment_hash": "0xff7940cbf36b830aa6ad8657cdfd0bfad9627b14190af43ab1621cef356db06e"
+      },
+      "result": {
+       "status": "Success",
+       "preimage": "0x847f1d42590215424c8d0258cd5f58ee1cc1efee1032f1b1035b3151c5f4f4da"
+      }
+     },
+     {
+      "at": "2026-12-17T23:40:59.850Z",
+      "node": "payee",
+      "method": "get_invoice(settled)",
+      "params": {
+       "payment_hash": "0xff7940cbf36b830aa6ad8657cdfd0bfad9627b14190af43ab1621cef356db06e"
+      },
+      "result": {
+       "status": "Paid"
+      }
+     },
+     {
+      "at": "2026-12-17T23:40:59.850Z",
+      "node": "payer",
+      "method": "get_payment(settled)",
+      "params": {
+       "payment_hash": "0xff7940cbf36b830aa6ad8657cdfd0bfad9627b14190af43ab1621cef356db06e"
+      },
+      "result": {
+       "status": "Success",
+       "preimage": "0x847f1d42590215424c8d0258cd5f58ee1cc1efee1032f1b1035b3151c5f4f4da"
+      }
+     },
+     {
+      "at": "2026-12-17T23:40:59.958Z",
+      "node": "gateway",
+      "method": "release_key",
+      "params": {
+       "requestId": "req_261324edf3c7",
+       "hK": "0x641ac3c889584c858eed17dc8bf06eb03d48ef1094f2f265524b9e7d3fbd8074"
+      },
+      "result": {
+       "ok": true,
+       "releasedAt": "2026-12-17T23:40:59.958Z"
+      }
+     }
+    ],
+    "balances": [
+     {
+      "label": "created (invoice Open)",
+      "at": "2026-12-17T23:40:57.414Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 4150000000,
+       "remote_balance": 35850000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 35850000000,
+       "remote_balance": 4150000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      }
+     },
+     {
+      "label": "held (Received \u2014 funds encumbered in TLC)",
+      "at": "2026-12-17T23:40:57.976Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 4150000000,
+       "remote_balance": 35850000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 200000000,
+       "pending_tlcs": 1
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 35850000000,
+       "remote_balance": 4150000000,
+       "offered_tlc_balance": 200000000,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      }
+     },
+     {
+      "label": "settled (Paid \u2014 funds moved to expert)",
+      "at": "2026-12-17T23:40:59.853Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 4350000000,
+       "remote_balance": 35650000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 35650000000,
+       "remote_balance": 4350000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      }
+     }
+    ]
+   },
+   "errors": [],
+   "invoiceFinalStatus": "Paid",
+   "paymentFinalChecked": true,
+   "expert": {
+    "handle": "nadia",
+    "name": "Nadia Okafor",
+    "role": "Fractional Product Operator \u00b7 ex-Stripe",
+    "bio": "I help seed-stage teams price, scope and ship payments products. I get more inbound than I can answer, so every Vouch reply is short, direct and guaranteed \u2014 or you get your money back plus my bond. Demo profile \u00b7 90-second reply window so you can watch a hold expire live.",
+    "priceUnits": 2,
+    "replyWindowSeconds": 90,
+    "bondUnits": 3,
+    "keyReleaseGraceSeconds": 20,
+    "color": "#1f5b4f",
+    "initials": "NO",
+    "createdAt": "2026-12-17T23:40:53.664Z",
+    "stats": {
+     "requestsHeld": 2,
+     "repliesSealed": 1,
+     "completed": 1,
+     "ghosted": 0,
+     "onTimeReplies": 1,
+     "onTimeRate": 1,
+     "medianReplyMs": 830,
+     "bondPerRequestUnits": null,
+     "slashedUnits": 0,
+     "keyWithheldClaims": 0
+    }
+   },
+   "keyClaimEligibleAt": null,
+   "replyRemainingMs": null,
+   "computed": {
+    "canPayDemo": false,
+    "canSeal": false,
+    "canReveal": false,
+    "canReleaseKey": false,
+    "canClaimBond": false,
+    "canCancel": false,
+    "isGhosted": false
+   }
+  }
+ ]
+}
